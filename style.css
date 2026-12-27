@@ -7,6 +7,11 @@
     scroll-behavior: smooth;
 }
 
+::selection {
+    background-color: #FFD15B;
+    color: #000;
+}
+
 .container {
     width: 80%;
     margin: auto;
@@ -902,6 +907,16 @@ footer a:hover {
     gap: 32px;
 }
 
+.burger {
+    display: none;
+    font-size: 26px;
+}
+
+.burger:hover {
+    color: orange;
+    transition: .2s;
+}
+
 
 @media (max-width: 1200px) {
     .container {
@@ -911,28 +926,23 @@ footer a:hover {
     .navbar {
         left: 5%;
         right: 5%;
-        padding-bottom: 65px;
     }
 
     .navbar span {
         font-size: 24px;
     }
 
-    .navbar ul,
-    .navbar ul li {
-        gap: 15px;
+    .links {
+        display: none;
+    }
+
+    .burger {
+        display: block;
     }
 
     .s-btn {
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: 15px;
-        text-align: center;
-    }
-
-    .hero {
-        padding-top: 190px;
+        margin-left: auto;
+        margin-right: 20px;
     }
 
     .hero .container,
@@ -960,12 +970,6 @@ footer a:hover {
         max-width: 500px;
     }
 
-    .articles,
-    .authors,
-    .community {
-        padding-top: 170px;
-    }
-
     .side {
         position: static;
     }
@@ -980,33 +984,11 @@ footer a:hover {
 
 @media (max-width: 768px) {
     .navbar {
-        flex-direction: column;
-        gap: 6px;
-        padding: 10px 10px 58px;
-    }
-
-    .navbar span {
-        line-height: 28px;
-    }
-
-    .navbar ul {
-        gap: 12px;
-    }
-
-    .navbar ul li {
-        margin-right: 0;
-    }
-
-    .navbar ul li a {
-        font-size: 12px;
-    }
-
-    .navbar ul li img {
-        display: none;
+        padding: 10px 20px;
     }
 
     .s-btn {
-        bottom: 12px;
+        display: none;
     }
 
     .shape {
@@ -1014,7 +996,7 @@ footer a:hover {
     }
 
     .hero {
-        padding: 170px 0 50px;
+        padding: 110px 0 50px;
     }
 
     .hero .container {
@@ -1046,7 +1028,7 @@ footer a:hover {
     .articles,
     .authors,
     .community {
-        padding: 160px 0 50px;
+        padding: 95px 0 50px;
     }
 
     .articles-title {
